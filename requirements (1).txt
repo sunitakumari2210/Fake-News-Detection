@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+seaborn
+nltk
+tensorflow
+scikit-learn
+streamlit
+requests
+
+
+
+
+
